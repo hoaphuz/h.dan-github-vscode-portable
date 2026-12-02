@@ -32,7 +32,7 @@ Nếu không dữ liệu phần mềm sẽ tự động tạo ở thư mục ng�
 
 ### Cách 1 sử dụng tệp lệnh chạy tự động
 
-[Tải tệp Cauhinh-userSettings-vscode-gitPortable.js](Cauhinh-userSettings-vscode-gitPortable.js) này về → Đặt tệp này vào thư mục chương trình VScode → xong nhấp đúp để chạy
+[Tải tệp Cauhinh-userSettings-vscode-gitPortable.js](https://github.com/hoaphuz/h.dan-github-vscode-portable/blob/main/Cauhinh-userSettings-vscode-gitPortable.js) này về → Đặt tệp này vào thư mục chương trình VScode → xong nhấp đúp để chạy
 Tập lệnh này sẽ tự động quét đường dẫn của VScode và Git xong tự động chèn đoạn mã cấu hình kết nối vào
 
 Tập lệnh này chạy được hay không phụ thuộc vào cấu trúc thư mục chạy phần mềm được lưu đúng không. Cấu trúc thư mục lưu như dưới là đúng
